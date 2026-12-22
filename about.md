@@ -8,5 +8,5 @@ permalink: /about/
   <h1>Tenpi</h1>
   <p class="lede">A simple homepage for Roblox experiments, notes, and projects from Tenpi, also known as ancandi.</p>
   <p>This page can grow as the site grows: add current work, favorite builds, useful links, or short updates without needing to rebuild the whole layout.</p>
-  <p><a href="https://www.youtube.com/@Tenpii">YouTube</a> · <a href="https://github.com/ImTenpi">GitHub</a></p>
+  <p><a href="https://www.youtube.com/@Tenpii">YouTube</a> · <a href="https://github.com/ImTenpi">GitHub</a> · <a href="https://tenpi.carrd.co">Carrd</a></p>
 </section>
