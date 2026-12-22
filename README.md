@@ -1,4 +1,4 @@
-# ancandi's homepage
+# Tenpi's homepage
 
 This repository is a Jekyll site ready for GitHub Pages.
 
