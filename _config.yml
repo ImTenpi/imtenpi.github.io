@@ -1,17 +1,17 @@
-title: "ancandi's homepage"
+title: "Tenpi's homepage"
 description: "Trying to get better at Roblox stuff."
-url: "https://ancandi.github.io"
+url: "https://imtenpi.github.io"
 baseurl: ""
 lang: en
 timezone: Asia/Taipei
 
 author:
-  name: "ancandi (and1)"
-  url: "https://x.com/and1exe"
+  name: "Tenpi"
+  url: "https://x.com/ImTenpi"
 
 social:
-  youtube: "https://www.youtube.com/@and1exe"
-  github: "https://github.com/ancandi"
+  youtube: "https://www.youtube.com/@Tenpii"
+  github: "https://github.com/ImTenpi"
 
 markdown: kramdown
 permalink: pretty
